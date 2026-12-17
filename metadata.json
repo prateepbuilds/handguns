@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
-  "requestFramePermissions": [],
+  "name": "ShootAR",
+  "description": "Browser-playable 3D augmented reality shooter with 360-degree enemy waves, gyroscope and mouse aiming, live camera passthrough, wave editor, and persistent highscores.",
+  "requestFramePermissions": ["camera"],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
